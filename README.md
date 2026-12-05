@@ -8,6 +8,8 @@
 
 > 我常做的事：把一个每天要点五次按钮的流程，拆成一次抓包、一段签名、一个 cron，然后忘掉它。
 
+**这页是项目索引**：在跑的自动化、在维护的扩展，以及一条能跑通的链路。仓库与动态见 [@ilostindream](https://github.com/ilostindream)。
+
 ## 开源
 
 | 项目 | 说明 | 关键技术 | 状态 |
@@ -55,4 +57,4 @@ cron 触发（云端，本机不开机也照跑）
 
 ---
 
-<p align="center"><sub>lostindream · since 2015</sub></p>
+<p align="center"><sub>lostindream · since 2015 · <a href="https://github.com/ilostindream">github.com/ilostindream</a></sub></p>
